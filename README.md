@@ -20,10 +20,10 @@ Each project represents a different opportunity to explore data, solve analytica
 
 ## PROJECT ARCHIVE
 
- Project | Date | Category |
-|---|---|---|
-| [Music Streaming Platform Performance Analytics](./music%20streaming%20analytics/) | May 2026 | Data Analytics |
-| [Pharmacy Sales & Profitability Analytics](./pharmacy%20sales%20analyitics/) | February 2026 | Business Analytics |
+ Project | Date | 
+|---|---|
+| [Music Streaming Platform Performance Analytics](./music%20streaming%20analytics/) | May 2026 | 
+| [Pharmacy Sales & Profitability Analytics](./pharmacy%20sales%20analyitics/) | February 2026 |
 
 *Each project includes its original development date and relevant technical context.*
 
