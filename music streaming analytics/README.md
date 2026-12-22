@@ -9,9 +9,13 @@ This project focuses on transforming streaming platform data into metrics center
 - **Revenue Performance:** MRR, ARPU, churn revenue, and MRR expansion/contraction.
 
 ## Preview
+  **Listening Behavior**
 - ![Listening Behavior](./1Streaming_Platform_Dashboard_.PNG)
+  **User Activity**
 - ![User Activity](./2Streaming_Platform_Dashboard_.PNG)
+  **Subscriber Lifecycle**
 - ![Subscriber Lifecycle](./3Streaming_Platform_Dashboard_.PNG)
+  **Revenue Performance**
 - ![Revenue Performance](./4Streaming_Platform_Dashboard_.PNG)
 
 ## Power BI File
