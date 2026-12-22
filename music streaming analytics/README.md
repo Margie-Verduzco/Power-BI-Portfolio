@@ -12,6 +12,6 @@ This project focuses on transforming streaming platform data into metrics center
 - ![Listening Behavior](./1Streaming_Platform_Dashboard_.PNG)
 - ![User Activity](./2Streaming_Platform_Dashboard_.PNG)
 - ![Subscriber Lifecycle](./3Streaming_Platform_Dashboard_.PNG)
-- ![Revenue Performance](./4Streaming_Platform_Dashboard%20.PNG)
+- ![Revenue Performance](./4Streaming_Platform_Dashboard_.PNG)
 
 [← Back to Portfolio](../)
