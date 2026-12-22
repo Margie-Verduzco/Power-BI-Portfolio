@@ -14,4 +14,7 @@ This project focuses on transforming streaming platform data into metrics center
 - ![Subscriber Lifecycle](./3Streaming_Platform_Dashboard_.PNG)
 - ![Revenue Performance](./4Streaming_Platform_Dashboard_.PNG)
 
+## Power BI File
+- [Download Dashboard (.pbix)](./Streaming%20Music%20Platform%20Performance.pbix)
+
 [← Back to Portfolio](../)
