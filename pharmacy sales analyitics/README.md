@@ -19,6 +19,7 @@ This project focuses on turning pharmacy sales and profitability data into a gui
 - ![Performance Overview](./4Pharmacy%20Sales%20Dashboard.PNG)
 
 ## Power BI File
+- [Download Dashboard (.pbix)](./Pharmacy%20Sales%20%26%20Profitability%20Analytics.pbix)
 
 
 [← Back to Portfolio](../)
